@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DREANEXUS | Neural Interface</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-bg"></div>
+    <div class="noise-overlay"></div>
+    <div class="scanline-vignette"></div>
+
+    <header class="nexus-header">
+        <div class="system-bar">
+            <div class="status-group">
+                <span class="pulse-dot"></span>
+                <span class="status-text">CORE: ONLINE</span>
+            </div>
+            <div class="date-time" id="systemClock"></div>
+        </div>
+
+        <h1 class="logo">DREANEXUS <span class="version">v1.0</span></h1>
+        
+        <div class="search-container">
+            <div class="search-wrapper">
+                <input type="text" id="searchInput" placeholder="SEARCH DATA SPHERE..." autocomplete="off">
+                <div class="focus-border"></div>
+                <div class="scan-bar"></div>
+            </div>
+        </div>
+    </header>
+
+    <main id="movieGrid" class="hologram-grid"></main>
+
+    <div id="movieModal" class="portal-overlay">
+        <div class="portal-container">
+            <button class="portal-close" id="closeBtn">EXIT_STATION</button>
+            <div id="modalBody" class="portal-content"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
